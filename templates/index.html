@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyrics Word Counter</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container mt-5">
+        <div class="card shadow-sm p-4">
+            <h1 class="mb-4 text-center">🎵 Lyrics Word Counter 🎵</h1>
+            <form method="post">
+                <div class="mb-3">
+                    <label class="form-label">Song Name</label>
+                    <input type="text" class="form-control" name="song" placeholder="Enter song name" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Artist Name</label>
+                    <input type="text" class="form-control" name="artist" placeholder="Enter artist name" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Word to Count</label>
+                    <input type="text" class="form-control" name="word" placeholder="Enter the word to count" required>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="btn btn-primary btn-lg">Search Song</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
